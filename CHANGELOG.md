@@ -1,6 +1,12 @@
 # Changelog
 
 All notable changes to the **Argenix** project will be documented in this file.
+## [0.0.2] - 2026-07-23
+
+### Added
+- **Extended Pricing Parameters**: Added support for supplier discounts (`supplier_discount`), customer discounts (`customer_discount`), Value Added Tax (`vat`), and Corporate Social Responsibility (`csr`) to the core calculation engine (`engine.py`).
+- **Transparency & Reporting**: Included explicit breakdown for VAT and CSR amounts in the engine's output dictionary and CLI results.
+- **CLI Enhancements**: Updated interactive command-line interface to accept optional financial adjustments with sensible defaults.
 
 ## [0.0.1] - 2026-06-22
 
