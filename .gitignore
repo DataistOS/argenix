@@ -1,15 +1,58 @@
 # =====================================================================
-# IDEs and Editors
+# IDEs, Editors, and OS Artifacts
 # =====================================================================
 .idea/
+.vscode/
+*.iml
 .DS_Store
+Thumbs.db
 
 # =====================================================================
-# Python Distribution and Bytecode
+# Environment and Secrets
+# =====================================================================
+# Keep local environment variables and API keys out of version control.
+.env
+.env.*
+!.env.example
+
+# =====================================================================
+# Python Distribution, Bytecode, and Virtual Environments
 # =====================================================================
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
 .venv/
 venv/
+ENV/
+
+# =====================================================================
+# Flutter and Dart Build, Tooling, and Cache Artifacts
+# =====================================================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+build/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+**/macos/Flutter/ephemeral/
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+**/android/.gradle/
+**/android/local.properties
+
+# =====================================================================
+# Go Binaries and Workspace Artifacts
+# =====================================================================
+# Track generated source files under sdk/go/, but ignore compiled binaries.
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work.sum

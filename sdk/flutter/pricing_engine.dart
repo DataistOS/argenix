@@ -37,7 +37,9 @@ PricingResult calculateFinalPrice({
   double priceWithHoldingCost = priceUsdAdjusted * pow(1 + m, t);
   double priceWithProfit = priceWithHoldingCost * (1 + profit);
 
-  double baseFinalSellingPrice = (fee < 1) ? (priceWithProfit / (1 - fee)) : priceWithProfit;
+  double baseFinalSellingPrice = (fee < 1)
+      ? (priceWithProfit / (1 - fee))
+      : priceWithProfit;
   double discountedPrice = baseFinalSellingPrice * (1 - customerDiscount);
   double priceWithVat = discountedPrice * (1 + vat);
   double finalSellingPrice = priceWithVat * (1 + csr);
@@ -45,7 +47,8 @@ PricingResult calculateFinalPrice({
   double csrAmount = (csr > 0) ? (finalSellingPrice * (csr / (1 + csr))) : 0.0;
   double vatAmount = (vat > 0) ? (discountedPrice * vat) : 0.0;
 
-  double profitAmount = priceWithProfit * (1 - customerDiscount) - priceWithHoldingCost;
+  double profitAmount =
+      priceWithProfit * (1 - customerDiscount) - priceWithHoldingCost;
 
   return PricingResult(
     priceUsdAdjusted: priceUsdAdjusted,
